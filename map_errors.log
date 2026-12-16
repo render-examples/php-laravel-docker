@@ -1,0 +1,515 @@
+2026-11-25 02:35:12 - PG error: ERROR:  column a.st_name does not exist
+LINE 11:                     a.st_name || ' ' ||
+                             ^
+HINT:  Perhaps you meant to reference the column "p.last_name" or the column "a.state".
+2026-11-25 02:35:12 - Query 1 failed: ERROR:  column a.st_name does not exist
+LINE 11:                     a.st_name || ' ' ||
+                             ^
+HINT:  Perhaps you meant to reference the column "p.last_name" or the column "a.state".
+2026-11-25 02:35:14 - PG error: ERROR:  column a.st_name does not exist
+LINE 11:                     a.st_name || ' ' ||
+                             ^
+HINT:  Perhaps you meant to reference the column "p.last_name" or the column "a.state".
+2026-11-25 02:35:14 - Query 1 failed: ERROR:  column a.st_name does not exist
+LINE 11:                     a.st_name || ' ' ||
+                             ^
+HINT:  Perhaps you meant to reference the column "p.last_name" or the column "a.state".
+2026-11-25 02:35:16 - PG error: ERROR:  column a.st_name does not exist
+LINE 11:                     a.st_name || ' ' ||
+                             ^
+HINT:  Perhaps you meant to reference the column "p.last_name" or the column "a.state".
+2026-11-25 02:35:16 - Query 1 failed: ERROR:  column a.st_name does not exist
+LINE 11:                     a.st_name || ' ' ||
+                             ^
+HINT:  Perhaps you meant to reference the column "p.last_name" or the column "a.state".
+2026-11-25 02:35:19 - PG error: ERROR:  column a.st_name does not exist
+LINE 11:                     a.st_name || ' ' ||
+                             ^
+HINT:  Perhaps you meant to reference the column "p.last_name" or the column "a.state".
+2026-11-25 02:35:19 - Query 1 failed: ERROR:  column a.st_name does not exist
+LINE 11:                     a.st_name || ' ' ||
+                             ^
+HINT:  Perhaps you meant to reference the column "p.last_name" or the column "a.state".
+2026-11-25 02:35:20 - PG error: ERROR:  column a.st_name does not exist
+LINE 11:                     a.st_name || ' ' ||
+                             ^
+HINT:  Perhaps you meant to reference the column "p.last_name" or the column "a.state".
+2026-11-25 02:35:20 - Query 1 failed: ERROR:  column a.st_name does not exist
+LINE 11:                     a.st_name || ' ' ||
+                             ^
+HINT:  Perhaps you meant to reference the column "p.last_name" or the column "a.state".
+2026-11-25 02:37:58 - PG error: ERROR:  column a.st_name does not exist
+LINE 11:                     a.st_name || ' ' ||
+                             ^
+HINT:  Perhaps you meant to reference the column "p.last_name" or the column "a.state".
+2026-11-25 02:37:58 - Query 1 failed: ERROR:  column a.st_name does not exist
+LINE 11:                     a.st_name || ' ' ||
+                             ^
+HINT:  Perhaps you meant to reference the column "p.last_name" or the column "a.state".
+2026-11-25 02:38:02 - PG error: ERROR:  column a.st_name does not exist
+LINE 11:                     a.st_name || ' ' ||
+                             ^
+HINT:  Perhaps you meant to reference the column "p.last_name" or the column "a.state".
+2026-11-25 02:38:02 - Query 1 failed: ERROR:  column a.st_name does not exist
+LINE 11:                     a.st_name || ' ' ||
+                             ^
+HINT:  Perhaps you meant to reference the column "p.last_name" or the column "a.state".
+2026-11-25 02:38:04 - PG error: ERROR:  column a.st_name does not exist
+LINE 11:                     a.st_name || ' ' ||
+                             ^
+HINT:  Perhaps you meant to reference the column "p.last_name" or the column "a.state".
+2026-11-25 02:38:04 - Query 1 failed: ERROR:  column a.st_name does not exist
+LINE 11:                     a.st_name || ' ' ||
+                             ^
+HINT:  Perhaps you meant to reference the column "p.last_name" or the column "a.state".
+2026-11-25 02:38:35 - PG error: ERROR:  column a.st_name does not exist
+LINE 11:                     a.st_name || ' ' ||
+                             ^
+HINT:  Perhaps you meant to reference the column "p.last_name" or the column "a.state".
+2026-11-25 02:38:35 - Query 1 failed: ERROR:  column a.st_name does not exist
+LINE 11:                     a.st_name || ' ' ||
+                             ^
+HINT:  Perhaps you meant to reference the column "p.last_name" or the column "a.state".
+2026-11-25 02:38:35 - PG error: ERROR:  column a.st_name does not exist
+LINE 11:                     a.st_name || ' ' ||
+                             ^
+HINT:  Perhaps you meant to reference the column "p.last_name" or the column "a.state".
+2026-11-25 02:38:35 - Query 1 failed: ERROR:  column a.st_name does not exist
+LINE 11:                     a.st_name || ' ' ||
+                             ^
+HINT:  Perhaps you meant to reference the column "p.last_name" or the column "a.state".
+2026-11-25 02:38:47 - PG error: ERROR:  column a.st_name does not exist
+LINE 11:                     a.st_name || ' ' ||
+                             ^
+HINT:  Perhaps you meant to reference the column "p.last_name" or the column "a.state".
+2026-11-25 02:38:47 - Query 1 failed: ERROR:  column a.st_name does not exist
+LINE 11:                     a.st_name || ' ' ||
+                             ^
+HINT:  Perhaps you meant to reference the column "p.last_name" or the column "a.state".
+2026-11-25 02:38:56 - PG error: ERROR:  column a.st_name does not exist
+LINE 11:                     a.st_name || ' ' ||
+                             ^
+HINT:  Perhaps you meant to reference the column "p.last_name" or the column "a.state".
+2026-11-25 02:38:56 - Query 1 failed: ERROR:  column a.st_name does not exist
+LINE 11:                     a.st_name || ' ' ||
+                             ^
+HINT:  Perhaps you meant to reference the column "p.last_name" or the column "a.state".
+2026-11-25 02:43:53 - PG error: ERROR:  column a.st_name does not exist
+LINE 11:                     a.st_name || ' ' ||
+                             ^
+HINT:  Perhaps you meant to reference the column "p.last_name" or the column "a.state".
+2026-11-25 02:43:53 - Query 1 failed: ERROR:  column a.st_name does not exist
+LINE 11:                     a.st_name || ' ' ||
+                             ^
+HINT:  Perhaps you meant to reference the column "p.last_name" or the column "a.state".
+2026-11-25 02:43:55 - PG error: ERROR:  column a.st_name does not exist
+LINE 11:                     a.st_name || ' ' ||
+                             ^
+HINT:  Perhaps you meant to reference the column "p.last_name" or the column "a.state".
+2026-11-25 02:43:55 - Query 1 failed: ERROR:  column a.st_name does not exist
+LINE 11:                     a.st_name || ' ' ||
+                             ^
+HINT:  Perhaps you meant to reference the column "p.last_name" or the column "a.state".
+2026-11-25 02:43:56 - PG error: ERROR:  column a.st_name does not exist
+LINE 11:                     a.st_name || ' ' ||
+                             ^
+HINT:  Perhaps you meant to reference the column "p.last_name" or the column "a.state".
+2026-11-25 02:43:56 - Query 1 failed: ERROR:  column a.st_name does not exist
+LINE 11:                     a.st_name || ' ' ||
+                             ^
+HINT:  Perhaps you meant to reference the column "p.last_name" or the column "a.state".
+2026-11-25 02:44:00 - PG error: ERROR:  column a.st_name does not exist
+LINE 11:                     a.st_name || ' ' ||
+                             ^
+HINT:  Perhaps you meant to reference the column "p.last_name" or the column "a.state".
+2026-11-25 02:44:00 - Query 1 failed: ERROR:  column a.st_name does not exist
+LINE 11:                     a.st_name || ' ' ||
+                             ^
+HINT:  Perhaps you meant to reference the column "p.last_name" or the column "a.state".
+2026-11-25 02:51:12 - PG error: ERROR:  column a.street_dir does not exist
+LINE 15:                              AND NULLIF(a.street_dir, '') IS...
+                                                 ^
+2026-11-25 02:51:12 - Query 1 failed: ERROR:  column a.street_dir does not exist
+LINE 15:                              AND NULLIF(a.street_dir, '') IS...
+                                                 ^
+2026-11-25 02:51:14 - PG error: ERROR:  column a.street_dir does not exist
+LINE 15:                              AND NULLIF(a.street_dir, '') IS...
+                                                 ^
+2026-11-25 02:51:14 - Query 1 failed: ERROR:  column a.street_dir does not exist
+LINE 15:                              AND NULLIF(a.street_dir, '') IS...
+                                                 ^
+2026-11-25 02:51:15 - PG error: ERROR:  column a.street_dir does not exist
+LINE 15:                              AND NULLIF(a.street_dir, '') IS...
+                                                 ^
+2026-11-25 02:51:15 - Query 1 failed: ERROR:  column a.street_dir does not exist
+LINE 15:                              AND NULLIF(a.street_dir, '') IS...
+                                                 ^
+2026-11-25 02:51:17 - PG error: ERROR:  column a.street_dir does not exist
+LINE 15:                              AND NULLIF(a.street_dir, '') IS...
+                                                 ^
+2026-11-25 02:51:17 - Query 1 failed: ERROR:  column a.street_dir does not exist
+LINE 15:                              AND NULLIF(a.street_dir, '') IS...
+                                                 ^
+2026-11-25 14:20:15 - PG error: ERROR:  syntax error at or near "WHEN"
+LINE 13:                 //        WHEN NULLIF(a.street_type, '') IS ...
+                                   ^
+2026-11-25 14:20:15 - Query 1 failed: ERROR:  syntax error at or near "WHEN"
+LINE 13:                 //        WHEN NULLIF(a.street_type, '') IS ...
+                                   ^
+2026-12-01 13:15:54 - Query 2 failed: ERROR:  syntax error at or near "ORDER"
+LINE 51: ...ce_entity) = '') ORDER BY a.longitude, a.latitude ORDER BY a...
+                                                              ^
+2026-12-01 13:15:55 - Query 2 failed: ERROR:  syntax error at or near "ORDER"
+LINE 51: ...ce_entity) = '') ORDER BY a.longitude, a.latitude ORDER BY a...
+                                                              ^
+2026-12-01 13:15:56 - Query 2 failed: ERROR:  syntax error at or near "ORDER"
+LINE 51: ...ce_entity) = '') ORDER BY a.longitude, a.latitude ORDER BY a...
+                                                              ^
+2026-12-01 13:15:58 - Query 2 failed: ERROR:  syntax error at or near "ORDER"
+LINE 51: ...ce_entity) = '') ORDER BY a.longitude, a.latitude ORDER BY a...
+                                                              ^
+2026-12-01 13:15:59 - Query 2 failed: ERROR:  syntax error at or near "ORDER"
+LINE 51: ...ce_entity) = '') ORDER BY a.longitude, a.latitude ORDER BY a...
+                                                              ^
+2026-12-01 13:16:02 - Query 2 failed: ERROR:  syntax error at or near "ORDER"
+LINE 51: ...ce_entity) = '') ORDER BY a.longitude, a.latitude ORDER BY a...
+                                                              ^
+2026-12-01 13:16:08 - Query 2 failed: ERROR:  syntax error at or near "ORDER"
+LINE 51: ...ce_entity) = '') ORDER BY a.longitude, a.latitude ORDER BY a...
+                                                              ^
+2026-12-01 13:16:08 - Query 2 failed: ERROR:  syntax error at or near "ORDER"
+LINE 51: ...ce_entity) = '') ORDER BY a.longitude, a.latitude ORDER BY a...
+                                                              ^
+2026-12-01 13:16:22 - Query 2 failed: ERROR:  syntax error at or near "ORDER"
+LINE 51: ...ce_entity) = '') ORDER BY a.longitude, a.latitude ORDER BY a...
+                                                              ^
+2026-12-01 13:18:53 - Query 2 failed: ERROR:  syntax error at or near "ORDER"
+LINE 51: ...ce_entity) = '') ORDER BY a.longitude, a.latitude ORDER BY a...
+                                                              ^
+2026-12-01 13:19:06 - Query 2 failed: ERROR:  syntax error at or near "ORDER"
+LINE 51: ...ce_entity) = '') ORDER BY a.longitude, a.latitude ORDER BY a...
+                                                              ^
+2026-12-01 13:19:07 - Query 2 failed: ERROR:  syntax error at or near "ORDER"
+LINE 51: ...ce_entity) = '') ORDER BY a.longitude, a.latitude ORDER BY a...
+                                                              ^
+2026-12-01 13:19:08 - Query 2 failed: ERROR:  syntax error at or near "ORDER"
+LINE 51: ...ce_entity) = '') ORDER BY a.longitude, a.latitude ORDER BY a...
+                                                              ^
+2026-12-14 01:41:48 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 p.needs_ride_to_poll AS needs_ride_to_poll, 
+                         ^
+2026-12-14 01:41:48 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 p.needs_ride_to_poll AS needs_ride_to_poll, 
+                         ^
+2026-12-14 01:41:51 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 p.needs_ride_to_poll AS needs_ride_to_poll, 
+                         ^
+2026-12-14 01:41:51 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 p.needs_ride_to_poll AS needs_ride_to_poll, 
+                         ^
+2026-12-14 01:41:52 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 p.needs_ride_to_poll AS needs_ride_to_poll, 
+                         ^
+2026-12-14 01:41:52 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 p.needs_ride_to_poll AS needs_ride_to_poll, 
+                         ^
+2026-12-14 01:41:53 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 p.needs_ride_to_poll AS needs_ride_to_poll, 
+                         ^
+2026-12-14 01:41:53 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 p.needs_ride_to_poll AS needs_ride_to_poll, 
+                         ^
+2026-12-14 01:43:11 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:43:11 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:43:13 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:43:13 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:43:16 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:43:16 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:43:17 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:43:17 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:43:22 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:43:22 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:43:32 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:43:32 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:30 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:30 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:42 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:42 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:46 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:46 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:46 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:46 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:46 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:46 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:46 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:46 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:46 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:46 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:46 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:46 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:46 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:46 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:46 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:46 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:46 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:46 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:46 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:46 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:47 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:47 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:47 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:47 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:47 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:47 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:47 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:47 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:47 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:47 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:47 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:47 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:47 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:47 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:47 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:47 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:47 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:47 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:47 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:47 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:47 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:47 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:47 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:47 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:47 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:47 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:47 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:47 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:48 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:48 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:48 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:48 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:48 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:48 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:48 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:48 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:48 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:48 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:48 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:48 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:48 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:48 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:48 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:48 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:48 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:48 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:48 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:48 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:48 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:48 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:48 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:48 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:48 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:45:48 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:46:36 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:46:36 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:46:36 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:46:36 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:46:37 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:46:37 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:46:41 - PG error: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
+2026-12-14 01:46:41 - Query 1 failed: ERROR:  column p.needs_ride_to_poll does not exist
+LINE 28:                 //p.needs_ride_to_poll AS needs_ride_to_poll...
+                           ^
